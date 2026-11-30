@@ -143,3 +143,13 @@ html[data-theme="light"] .modal-backdrop{background:#35251d99}
 /* v7: placeholder z kotem kucharzem */
 .placeholder-image{object-fit:contain!important;background:#251811!important;padding:8px}
 html[data-theme="light"] .placeholder-image{background:#f1e4d8!important}
+
+/* v8: wygodniejsze tagi i nawigacja panelu administratora */
+.tag-choice.tag-hidden{display:none!important}
+.tag-expand{font-size:11px;padding:8px 12px;align-self:flex-start}
+.admin-bulk-actions{align-items:center}
+.admin-jump{font-size:11px;padding:10px 12px;white-space:nowrap}
+#adminSecondarySettings{scroll-margin-top:88px}
+#adminDishList{scroll-margin-top:84px}
+.admin-settings-heading{align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.admin-jump{flex:1}.admin-settings-heading h3{flex:1 1 100%}}
